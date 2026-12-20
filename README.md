@@ -1,2 +1,119 @@
-# oversia-mcp
-Oversia MCP server docs: human-in-the-loop approval for AI agents. Your AI asks you first before it buys, books or signs up. Claude, ChatGPT, Cursor, VS Code.
+<p align="center"><img src="assets/oversia-logo-128.png" width="96" alt="Oversia logo"></p>
+
+<h1 align="center">Oversia: AI agent approval</h1>
+<p align="center"><b>Your AI asks you first before it buys, books or signs up.</b><br>
+Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP client.</p>
+
+<p align="center">
+<a href="https://oversia.ai">oversia.ai</a> ·
+<a href="https://claude.ai/directory/connectors/oversia">Claude directory</a> ·
+<a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.oversia">MCP Registry</a> ·
+<a href="https://oversia.ai/help/connect">Setup guide</a>
+</p>
+
+<p align="center"><a href="https://mcptry.com/servers/ai.oversia/oversia"><img src="https://mcptry.com/badge/ai.oversia/oversia" alt="mcptry status"></a> <a href="https://mcptry.com/servers/ai.oversia/ai-act-check"><img src="https://mcptry.com/badge/ai.oversia/ai-act-check" alt="mcptry status: AI Act checker"></a></p>
+
+---
+
+Oversia is a remote **MCP server** that adds a human approval step to AI agents. When your AI assistant is about to buy something, book travel, renew a subscription, borrow money or sign you up, it asks you first. You tap **Yes** or **No** on your phone, and nothing happens without you.
+
+| | |
+|---|---|
+| **MCP endpoint** | `https://oversia.ai/mcp` (OAuth 2.1, sign in and press Allow, no API key) |
+| **Free AI Act checker** | `https://oversia.ai/mcp/free` (no account) |
+| **Transport** | Streamable HTTP |
+| **Registry names** | `ai.oversia/oversia`, `ai.oversia/ai-act-check` |
+| **Languages** | English, German, French, Italian, Spanish, Dutch |
+
+## What it does
+
+- **Ask before my AI buys:** every purchase, booking or sign-up waits for your OK
+- **AI spending limits:** a per-buy limit plus a weekly or monthly budget
+- **Always ask** for credit, renewals, travel and health
+- **Stop all:** one button pauses every connected AI (free, always)
+- **A receipt for every decision**
+- **One link covers every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
+
+**For small businesses:** human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show human oversight under the **EU AI Act**, plus a free EU AI Act checker.
+
+Your AI can never approve anything itself. Only you can say yes, in Oversia.
+
+## Connect in 30 seconds
+
+Connector link: **`https://oversia.ai/mcp`**
+
+| App | Guide |
+|---|---|
+| Claude (web, desktop, mobile) | [docs/claude.md](docs/claude.md) |
+| ChatGPT | [docs/chatgpt.md](docs/chatgpt.md) |
+| Cursor | [docs/cursor.md](docs/cursor.md) |
+| VS Code and GitHub Copilot | [docs/vs-code.md](docs/vs-code.md) |
+| Gemini and Gemini CLI | [docs/gemini.md](docs/gemini.md) |
+| Mistral Le Chat | [docs/le-chat.md](docs/le-chat.md) |
+| Perplexity | [docs/perplexity.md](docs/perplexity.md) |
+| Any other MCP client | Paste the connector link, sign in and press Allow |
+
+Claude Code:
+
+```bash
+claude mcp add --transport http oversia https://oversia.ai/mcp
+```
+
+Generic `mcp.json`:
+
+```json
+{ "mcpServers": { "oversia": { "url": "https://oversia.ai/mcp" } } }
+```
+
+## Tools
+
+| Tool | Account | What it does |
+|---|---|---|
+| `ask_before_acting` | Personal | Checks a purchase, payment, sign-up or loan with you before your AI does it. Returns go ahead, no, or wait. |
+| `check_ask` | Personal | Waits up to a minute for your answer to a held ask. |
+| `log_decision` | Business | Records an AI decision and holds it for a person when it is over one of your limits. |
+| `get_decision` | Business | Shows the status and proof link of one recorded decision. |
+| `list_held` | Business | Lists the decisions waiting for a person. |
+| `check_ai_act` | Free, no account | Answers whether the EU AI Act applies to a business, and what to do next. |
+| `explain_ai_act` | Free, no account | Explains one AI Act duty in plain English. |
+| `ai_act_dates` | Free, no account | Lists the AI Act dates that matter. |
+| `get_ai_notice` | Free, no account | Writes a short "you are talking to an AI" notice for a website or chatbot. |
+
+The tools you see depend on your account. The free AI Act tools also work without an account at `https://oversia.ai/mcp/free`.
+
+## Try it
+
+- "Ask me first before you buy anything over €50."
+- "Buy these trainers for €120." Your AI checks with Oversia, you get an alert, and nothing happens until you say yes.
+- "What is my AI waiting for me to approve?"
+- "Does the EU AI Act apply to my business?"
+
+## Pricing
+
+| Plan | Price |
+|---|---|
+| Free | 3 saves, Stop all free, always |
+| Personal | €2.99 a month or €24.99 a year |
+| Small business | €19 a month (founding price, normally €29, until 2 Dec 2027) |
+
+## Your data
+
+Oversia stores a short summary of each action your AI asks about (what, who, how much, your answer). It never asks for passwords or card numbers, does not sell your data and does not use it to train AI. Oversia sees what your AI sends it; it can't stop things your AI does without asking. [Privacy policy](https://oversia.ai/privacy) · [Terms](https://oversia.ai/terms)
+
+## Listed on
+
+[Claude directory](https://claude.ai/directory/connectors/oversia) ·
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.oversia) ·
+[Glama](https://glama.ai/mcp/connectors/ai.oversia/oversia) ·
+[mcp.so](https://mcp.so/servers/oversia-ai-agent-approval-asks-you-before-your-ai-buys) ·
+[mcptry](https://mcptry.com/servers/ai.oversia/oversia)
+
+## Support
+
+Email [support@oversia.ai](mailto:support@oversia.ai) or open an issue in this repository.
+
+---
+
+This repository holds public documentation only. The Oversia service is closed source and built on patent-pending technology. Oversia™ is a trade mark of Sentinel Governance Ltd (UK application UK00004491788). The documentation text is licensed CC BY 4.0; the name and logo are not. Not legal advice.
+
+<sub>Keywords: AI agent approval, human in the loop, ask before buying, AI spending limit, agent guardrails, AI agent safety, human oversight, EU AI Act, MCP server, Claude connector, ChatGPT app, remote MCP, OAuth MCP.</sub>
