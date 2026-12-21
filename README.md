@@ -113,6 +113,8 @@ Oversia stores a short summary of each action your AI asks about (what, who, how
 
 Email [support@oversia.ai](mailto:support@oversia.ai) or open an issue in this repository.
 
+Follow Oversia on X: [@Oversiaai](https://x.com/Oversiaai)
+
 ---
 
 This repository holds public documentation only. The Oversia service is closed source and built on patent-pending technology. Oversia™ is a trade mark of Sentinel Governance Ltd (UK application UK00004491788). The documentation text is licensed CC BY 4.0; the name and logo are not. Not legal advice.
