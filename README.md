@@ -15,7 +15,7 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 
 ---
 
-Oversia is a remote **MCP server** that adds a human approval step to AI agents. Your AI gets on with everyday things inside your limits, and only stops to ask you when something looks unusual or breaks your rules: a big spend, a new shop, a loan, a contract or anything you've said must always ask. Then your phone asks: one tap, **Yes** or **Stop**, and nothing unusual happens without you.
+Oversia is a remote **MCP server** that adds a human approval step to AI agents. Your AI gets on with everyday things inside your limits, and only stops to ask you when something looks unusual or breaks your rules: a big spend, a new shop, a loan, a contract or anything you've said must always ask. Then your phone asks: take a breath, then tap **Yes** or **Stop**.
 
 | | |
 |---|---|
@@ -27,15 +27,15 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 ## What it does
 
-- **Asks only when it matters:** anything over your limits, outside your shops or against your rules waits for your OK
+- **A second pair of eyes, outside your AI:** you may never need it, but anything over your limits, outside your shops or against your rules waits for your OK
 - **AI spending limits:** a per-buy limit plus a weekly or monthly budget
 - **Always ask** for credit, renewals, travel and health
 - **Stop all:** one button pauses every connected AI (free, always)
 - **A receipt for every decision**
-- **One link covers every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
+- **One link, one limit, one Stop all for every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
 - **Family mode, included in Personal:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). See [oversia.ai/for-families](https://oversia.ai/for-families)
 
-**For small businesses:** human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show human oversight under the **EU AI Act**, plus a free EU AI Act checker.
+**For small businesses:** human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show the human oversight the **EU AI Act** requires for high-risk AI, plus a free EU AI Act checker.
 
 Your AI can never approve anything itself. Only you can say yes, in Oversia.
 
