@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/oversia-logo-128.png" width="96" alt="Oversia logo"></p>
 
 <h1 align="center">Oversia: AI agent approval</h1>
-<p align="center"><b>Your AI asks you first before it buys, books or signs up.</b><br>
+<p align="center"><b>Your AI can spend your money. Oversia asks you when it looks wrong.</b><br>
 Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP client.</p>
 
 <p align="center">
@@ -15,7 +15,7 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 
 ---
 
-Oversia is a remote **MCP server** that adds a human approval step to AI agents. When your AI assistant is about to buy something, book travel, renew a subscription, borrow money or sign you up, it asks you first. You tap **Yes** or **No** on your phone, and nothing happens without you.
+Oversia is a remote **MCP server** that adds a human approval step to AI agents. Your AI gets on with everyday things inside your limits, and only stops to ask you when something looks unusual or breaks your rules: a big spend, a new shop, a loan, a contract or anything you've said must always ask. Then your phone asks: one tap, **Yes** or **Stop**, and nothing unusual happens without you.
 
 | | |
 |---|---|
@@ -27,7 +27,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 ## What it does
 
-- **Ask before my AI buys:** every purchase, booking or sign-up waits for your OK
+- **Asks only when it matters:** anything over your limits, outside your shops or against your rules waits for your OK
 - **AI spending limits:** a per-buy limit plus a weekly or monthly budget
 - **Always ask** for credit, renewals, travel and health
 - **Stop all:** one button pauses every connected AI (free, always)
