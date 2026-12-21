@@ -33,7 +33,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 - **Stop all:** one button pauses every connected AI (free, always)
 - **A receipt for every decision**
 - **One link covers every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
-- **Family mode:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). See [oversia.ai/for-families](https://oversia.ai/for-families)
+- **Family mode, included in Personal:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). See [oversia.ai/for-families](https://oversia.ai/for-families)
 
 **For small businesses:** human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show human oversight under the **EU AI Act**, plus a free EU AI Act checker.
 
@@ -94,7 +94,7 @@ The tools you see depend on your account. The free AI Act tools also work withou
 | Plan | Price |
 |---|---|
 | Free | 3 saves, Stop all free, always |
-| Personal | €2.99 a month or €24.99 a year |
+| Personal | €2.99 a month or €24.99 a year. Family included (up to 5 children) |
 | Small business | €19 a month or €190 a year (founding price for sign-ups before 2 Dec 2027, then €29). 14 days free, no card |
 
 ## Your data
