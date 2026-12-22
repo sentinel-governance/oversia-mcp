@@ -35,9 +35,11 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 - **One link, one limit, one Stop all for every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
 - **Family mode, included in Personal:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). See [oversia.ai/for-families](https://oversia.ai/for-families)
 
-**For small businesses:** human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show the human oversight the **EU AI Act** requires for high-risk AI, plus a free EU AI Act checker.
+**For small businesses: Human in the loop. On the record.** Human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show the human oversight the **EU AI Act** requires for high-risk AI, plus a free EU AI Act checker.
 
-Your AI can never approve anything itself. Only you can say yes, in Oversia.
+A connected AI app can ask, but never approve. Only a person can say yes, in Oversia or from their own email.
+
+**Security:** a security log of sign-ins and new passkeys, phones and keys, an email when one is added, and "sign out all other devices". In Personal, once you set up a passkey or phone key, every Yes needs it.
 
 ## Connect in 30 seconds
 
