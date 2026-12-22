@@ -15,7 +15,7 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 
 ---
 
-Oversia is a remote **MCP server** that adds a human approval step to AI agents. Your AI gets on with everyday things inside your limits, and only stops to ask you when something looks unusual or breaks your rules: a big spend, a new shop, a loan, a contract or anything you've said must always ask. Then your phone asks: take a breath, then tap **Yes** or **Stop**.
+Oversia is a remote **MCP server** that adds a human approval step to AI agents. Your AI gets on with everyday things inside your limits, and only stops to ask you when something looks unusual or breaks your rules: a big spend, a shop you haven't listed, a loan, a contract or anything you've said must always ask. Then your phone asks: take a breath, then tap **Yes** or **Stop**.
 
 | | |
 |---|---|
@@ -30,10 +30,10 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 - **Belt and braces for your AI:** better to have it and not need it than need it and not have it. Anything over your limits, outside your shops or against your rules waits for your OK
 - **AI spending limits:** a per-buy limit plus a weekly or monthly budget
 - **Always ask** for credit, renewals, travel and health
-- **Stop all:** one button pauses every connected AI (free, always)
+- **Stop all:** one button cuts off every AI you connected. You're back in charge (free, always)
 - **A receipt for every decision**
 - **One link, one limit, one Stop all for every AI:** Claude, ChatGPT, Cursor, VS Code and any MCP client
-- **Family mode, included in Personal:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). See [oversia.ai/for-families](https://oversia.ai/for-families)
+- **Family mode, included in Personal:** kids can ask the family AI, only a parent can say yes (up to 5 children, game money and sign-ups always ask, Stranger alerts). Works with ChatGPT and more today; Claude is adults-only for now. See [oversia.ai/for-families](https://oversia.ai/for-families)
 
 **For small businesses: Human in the loop. On the record.** Human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show the human oversight the **EU AI Act** requires for high-risk AI, plus a free EU AI Act checker.
 
