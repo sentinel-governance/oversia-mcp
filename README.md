@@ -27,7 +27,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 ## What it does
 
-- **A second pair of eyes, outside your AI:** you may never need it, but anything over your limits, outside your shops or against your rules waits for your OK
+- **Belt and braces for your AI:** better to have it and not need it than need it and not have it. Anything over your limits, outside your shops or against your rules waits for your OK
 - **AI spending limits:** a per-buy limit plus a weekly or monthly budget
 - **Always ask** for credit, renewals, travel and health
 - **Stop all:** one button pauses every connected AI (free, always)
