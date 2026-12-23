@@ -11,7 +11,11 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 <a href="https://oversia.ai/help/connect">Setup guide</a>
 </p>
 
-<p align="center"><a href="https://mcptry.com/servers/ai.oversia/oversia"><img src="https://mcptry.com/badge/ai.oversia/oversia" alt="mcptry status"></a> <a href="https://mcptry.com/servers/ai.oversia/ai-act-check"><img src="https://mcptry.com/badge/ai.oversia/ai-act-check" alt="mcptry status: AI Act checker"></a></p>
+<p align="center"><a href="https://mcptry.com/servers/ai.oversia/oversia"><img src="https://mcptry.com/badge/ai.oversia/oversia" alt="mcptry status"></a> <a href="https://mcptry.com/servers/ai.oversia/ai-act-check"><img src="https://mcptry.com/badge/ai.oversia/ai-act-check" alt="mcptry status: AI Act checker"></a> <a href="https://github.com/sentinel-governance/oversia-mcp/stargazers"><img src="https://img.shields.io/github/stars/sentinel-governance/oversia-mcp?style=flat&label=stars&color=2e3bff" alt="GitHub stars"></a> <a href="https://github.com/sentinel-governance/oversia-mcp/discussions"><img src="https://img.shields.io/badge/questions-ask%20here-12c98a" alt="Ask a question"></a></p>
+
+<p align="center"><img src="assets/demo.gif" width="640" alt="Example: Claude and ChatGPT connect to one Oversia link. The AI wants to pay 640 euros for a hotel, over a 50 euro limit. The person taps Stop and nothing is paid."></p>
+
+<p align="center">⭐ <b>Find it useful? <a href="https://github.com/sentinel-governance/oversia-mcp">Star this repo</a></b> so other people can find it.</p>
 
 ---
 
@@ -21,7 +25,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 |---|---|
 | **MCP endpoint** | `https://oversia.ai/mcp` (OAuth 2.1, sign in and press Allow, no API key) |
 | **Free AI Act checker** | `https://oversia.ai/mcp/free` (no account) |
-| **Free AI Act chatbot notice** | [oversia.ai/ai-notice](https://oversia.ai/ai-notice): check your site, paste one line, 17 languages |
+| **Free AI Act chatbot notice** | [Paste one line](docs/ai-notice.md), 17 languages. Or [check your site first](https://oversia.ai/ai-notice) |
 | **Transport** | Streamable HTTP |
 | **Registry names** | `ai.oversia/oversia`, `ai.oversia/ai-act-check` |
 | **Languages** | English, German, French, Italian, Spanish, Dutch, Portuguese (Brazil), Indonesian, Hindi, Japanese, Korean, Polish, Swedish, Turkish, Vietnamese, Thai, Arabic |
@@ -112,11 +116,12 @@ Oversia stores a short summary of each action your AI asks about (what, who, how
 [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.oversia) ·
 [Glama](https://glama.ai/mcp/connectors/ai.oversia/oversia) ·
 [mcp.so](https://mcp.so/servers/oversia-ai-agent-approval-asks-you-before-your-ai-buys) ·
-[mcptry](https://mcptry.com/servers/ai.oversia/oversia)
+[mcptry](https://mcptry.com/servers/ai.oversia/oversia) ·
+[Awesome AI Governance](https://github.com/agentrust-io/awesome-ai-governance)
 
 ## Support
 
-Email [support@oversia.ai](mailto:support@oversia.ai) or open an issue in this repository.
+Email [support@oversia.ai](mailto:support@oversia.ai) ask in [Discussions](https://github.com/sentinel-governance/oversia-mcp/discussions), or open an issue. Updates are posted under [Releases](https://github.com/sentinel-governance/oversia-mcp/releases): choose **Watch → Custom → Releases** to hear about them.
 
 Follow Oversia on X: [@Oversiaai](https://x.com/Oversiaai)
 
