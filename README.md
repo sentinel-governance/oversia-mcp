@@ -46,6 +46,8 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 A connected AI app can ask, but never approve. Only a person can say yes, in Oversia or from their own email.
 
+**One firm, everyone's AI:** invite your people, and each connects their own AI. You choose who says yes: one person, any two, or all of them, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
+
 **Security:** a security log of sign-ins and new passkeys, phones and keys, an email when one is added, and "sign out all other devices". In Personal, once you set up a passkey or phone key, every Yes needs it.
 
 ## Connect in 30 seconds
@@ -104,7 +106,7 @@ The tools you see depend on your account. The free AI Act tools also work withou
 |---|---|
 | Free | 3 saves, Stop all free, always |
 | Personal | €2.99 a month or €24.99 a year. Family included (up to 5 children) |
-| Small business | €19 a month or €190 a year (founding price for sign-ups before 2 Dec 2027, then €29). 14 days free, no card |
+| Small business | €19 a month or €190 a year, for up to 5 people (founding price for sign-ups before 2 Dec 2027, then €29). Each extra person: €5 a month or €50 a year. 14 days free, no card |
 
 ## Your data
 
