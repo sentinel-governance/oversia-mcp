@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/oversia-logo-128.png" width="96" alt="Oversia logo"></p>
 
 <h1 align="center">Oversia: AI agent approval</h1>
-<p align="center"><b>Your AI can spend your money. Oversia asks you when it looks wrong.</b><br>
+<p align="center"><b>Your AI can spend and sign for you. Oversia makes it ask you first.</b><br>
 Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP client.</p>
 
 <p align="center">
