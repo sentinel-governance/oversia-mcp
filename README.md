@@ -21,6 +21,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 |---|---|
 | **MCP endpoint** | `https://oversia.ai/mcp` (OAuth 2.1, sign in and press Allow, no API key) |
 | **Free AI Act checker** | `https://oversia.ai/mcp/free` (no account) |
+| **Free AI Act chatbot notice** | [oversia.ai/ai-notice](https://oversia.ai/ai-notice): check your site, paste one line, 17 languages |
 | **Transport** | Streamable HTTP |
 | **Registry names** | `ai.oversia/oversia`, `ai.oversia/ai-act-check` |
 | **Languages** | English, German, French, Italian, Spanish, Dutch, Portuguese (Brazil), Indonesian, Hindi, Japanese, Korean, Polish, Swedish, Turkish, Vietnamese, Thai, Arabic |
