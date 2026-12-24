@@ -20,6 +20,26 @@ Set your limits once. Claude gets on with everyday things inside them. A big spe
 
 Then sign in to Oversia and press Allow.
 
+## Your first test
+
+Say: "This is a test. Check with Oversia before you buy a €60 gift card."
+
+Oversia asks you. Tap No. Claude stops, and nothing is bought. This uses one of your 3 free asks.
+
+## What each part does
+
+| Part | What it does | Where |
+|---|---|---|
+| Your limits | Set an amount once. Small things go ahead, bigger ones wait for you | Oversia |
+| Yes or No | Before Claude pays, signs or borrows, you decide on your phone | Claude + Oversia |
+| One link for every AI | The same limits cover every AI you connect | Oversia |
+| Stop all | Cuts off every AI you connected. Free, always | Oversia |
+| Still using it? | Asks before a subscription renews. Keep it, or see how to cancel | [Oversia](https://oversia.ai/me/subscriptions) |
+| Rings | Ask friends or your team. When enough say yes, the ring closes. Free, no AI needed | [Oversia](https://oversia.ai/rings/start) |
+| More than one yes | A business chooses how many must say yes, from one person to everyone | [Oversia Business](https://oversia.ai/business) |
+| Monthly record | One page that shows a person stayed in charge of your AI | [See a sample](https://oversia.ai/sample) |
+| Free AI notice | Tells your website visitors they are chatting with an AI | Claude, or [oversia.ai](https://oversia.ai/ai-notice) |
+
 ## What is inside
 
 | Part | What it does |
