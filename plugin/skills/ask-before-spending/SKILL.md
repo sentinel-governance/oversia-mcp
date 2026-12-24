@@ -7,13 +7,15 @@ description: Checks with the person through Oversia before an action that costs 
 
 Oversia holds an action until the person answers in Oversia. It only sees what is sent to it, so check before the action, not after.
 
+Use the section that matches the tools available. If neither set is there, Oversia is not connected.
+
 ## Personal account (tools: `ask_before_acting`, `check_ask`)
 
-1. Work out the full cost now, the currency, who gets the money and the kind: `purchase`, `credit`, `renewing` or `other`. For credit, also find the total to be repaid.
+1. Work out the full cost now, the currency, who gets the money and the kind: `purchase`, `credit`, `renewing` or `other`. For a subscription, give the first payment and put the later price and how often it renews in the description. For credit, also find the total to be repaid.
 2. Call `ask_before_acting` before the final step (pay, confirm, sign, subscribe). Fill in `risk` if it is a contract, credit, a money transfer, age-restricted, a public post about someone, or shares personal data.
 3. Follow the answer:
    - `go_ahead`: do it, and mention that it was within their rules or that they said yes.
-   - `wait`: do not do it. Tell the person once that they have been asked, then call `check_ask` with the `ask_id`.
+   - `wait`: do not do it. Tell the person once that they have been asked, then call `check_ask` with the `ask_id`. It waits up to a minute. If there is still no answer after a few tries, stop and say it is waiting in Oversia.
    - `no`: do not do it, and do not look for another way to do the same thing.
 4. If something changes after a yes, ask again.
 
