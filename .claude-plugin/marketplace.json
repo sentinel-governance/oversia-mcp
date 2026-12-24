@@ -1,0 +1,12 @@
+{
+  "name": "oversia",
+  "owner": { "name": "Sentinel Governance Ltd", "email": "support@oversia.ai" },
+  "description": "The Oversia plugin: your AI asks you before it spends or signs.",
+  "plugins": [
+    {
+      "name": "oversia",
+      "source": "./plugin",
+      "description": "Your AI can spend and sign for you. Oversia makes it ask you first."
+    }
+  ]
+}

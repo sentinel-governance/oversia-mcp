@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "oversia": { "type": "http", "url": "https://oversia.ai/mcp" },
+    "oversia-ai-act": { "type": "http", "url": "https://oversia.ai/mcp/free" }
+  }
+}

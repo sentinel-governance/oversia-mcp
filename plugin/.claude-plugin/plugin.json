@@ -1,0 +1,16 @@
+{
+  "name": "oversia",
+  "displayName": "Oversia",
+  "version": "1.0.0",
+  "description": "Your AI can spend and sign for you. Oversia makes it ask you first. Approve purchases, sign-ups and contracts on your phone, and check the EU AI Act.",
+  "author": {
+    "name": "Sentinel Governance Ltd",
+    "email": "support@oversia.ai",
+    "url": "https://oversia.ai"
+  },
+  "homepage": "https://oversia.ai",
+  "repository": "https://github.com/sentinel-governance/oversia-mcp",
+  "privacyPolicyUrl": "https://oversia.ai/privacy",
+  "license": "CC-BY-4.0",
+  "keywords": ["approval", "human in the loop", "spending limit", "ask before buying", "AI safety", "guardrails", "purchases", "subscriptions", "EU AI Act", "compliance"]
+}
