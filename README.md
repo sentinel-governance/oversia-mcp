@@ -46,7 +46,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 A connected AI app can ask, but never approve. Only a person can say yes, in Oversia or from their own email.
 
-**One firm, everyone's AI:** invite your people, and each connects their own AI. You choose who says yes: one person, any two, or all of them, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
+**One firm, everyone's AI:** invite your people, and each connects their own AI. You choose how many must say yes, from one person to everyone, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
 
 **Security:** a security log of sign-ins and new passkeys, phones and keys, an email when one is added, and "sign out all other devices". In Personal, once you set up a passkey or phone key, every Yes needs it.
 
