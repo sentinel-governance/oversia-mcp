@@ -114,7 +114,7 @@ The tools you see depend on your account. The free AI Act tools also work withou
 | Plan | Price |
 |---|---|
 | Free | First 3 asks, Stop all free, always |
-| Personal | €2.99 a month or €24.99 a year (30 days' money back on the yearly plan). Family included (up to 5 children) |
+| Personal | €2.99 a month or €24.99 a year (30 days' money back on the yearly plan). Family included (up to 5 children, plus a parent or grandparent) |
 | Small business | €19 a month or €190 a year, for up to 5 people and any number of AI tools (founding price for sign-ups before 2 Dec 2027, then €29). Each step of €5 a month (€50 a year) adds 1 person and 10,000 decisions a month. 14 days free, no card. 250 staff or more: from €1,250 a month |
 
 ## Your data
