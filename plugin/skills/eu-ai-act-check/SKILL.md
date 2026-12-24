@@ -14,7 +14,7 @@ These tools are free and need no account.
    - they build AI or sell it under their own name
    - staff use AI tools at work
 2. Call `check_ai_act`. Add yearly turnover only if they offer it.
-3. Answer in this order: does it apply, what to do next, the dates, then the highest possible fine.
-4. For one specific question use `explain_ai_act`. For deadlines use `ai_act_dates`. For a chatbot notice use `get_ai_notice` and show where to paste the code.
+3. Answer in this order: does it apply, what to do next, the dates, then the highest possible fine. Put any duty whose date has already passed first and say it applies now.
+4. For one specific question use `explain_ai_act`. For deadlines use `ai_act_dates`. If the chatbot duty applies, offer a free notice, and call `get_ai_notice` only when they want it. Show where to paste the code, and say that it loads from oversia.ai.
 
 Say that this is guidance, not legal advice. Do not call a business compliant on the strength of this check.
