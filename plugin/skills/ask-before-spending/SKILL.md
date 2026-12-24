@@ -25,6 +25,20 @@ Use the section that matches the tools available. If neither set is there, Overs
 1. Call `log_decision` before an action that affects a customer, an employee, money or a booking. Send simple values such as an amount, never personal data.
 2. If the status is `held`, stop. Carry on only when `get_decision` returns `issued`. If it returns `rejected`, do not do it.
 3. When someone asks what is waiting for approval, call `list_held`.
+4. The firm sets, in Oversia, how many people must say yes. An action stays `held` until enough have, and one No stops it. Do not say it is approved after the first yes.
+
+## What the person does in Oversia, not here
+
+No tool covers these. If they ask, say what it does in a line and give the link. Do not say you have done it for them.
+
+| They ask about | What it does | Where |
+|---|---|---|
+| Limits | They set the amounts once, for every AI they connect | https://oversia.ai |
+| Stop all | Cuts off every AI they connected. Free, always | https://oversia.ai |
+| Subscriptions, "still using it?" | Asks before one renews: keep it, or see how to cancel. It covers what their AI signed up for and what they add. It cannot see their bank or cancel for them | https://oversia.ai/me/subscriptions |
+| Several approvers | A business chooses how many must say yes, from one person to everyone | https://oversia.ai/business |
+| Monthly record | One page a month that shows a person stayed in charge | https://oversia.ai/sample |
+| Rings | Ask friends or a team a question. When enough say yes, the ring closes. Free, no AI needed | https://oversia.ai/rings/start |
 
 ## Always
 
