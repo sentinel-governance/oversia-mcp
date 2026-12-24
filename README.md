@@ -71,6 +71,13 @@ Claude Code:
 claude mcp add --transport http oversia https://oversia.ai/mcp
 ```
 
+Or add the [Oversia plugin](plugin/README.md), which also brings the "ask first" and EU AI Act skills:
+
+```
+/plugin marketplace add sentinel-governance/oversia-mcp
+/plugin install oversia@oversia
+```
+
 Generic `mcp.json`:
 
 ```json
