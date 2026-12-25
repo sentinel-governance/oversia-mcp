@@ -20,20 +20,6 @@ Set your limits once. Claude gets on with everyday things inside them. A big spe
 
 Then sign in to Oversia and press Allow.
 
-## Your first test
-
-Say: "This is a test. Check with Oversia before you buy a €60 gift card."
-
-Oversia asks you. Tap No. Claude stops, and nothing is bought. This uses one of your 3 free asks.
-
-## What you get
-
-| Part | What it does |
-|---|---|
-| Your limits | Small things go ahead. Bigger ones wait for you |
-| Yes or No | You decide on your phone |
-| Stop all | Cuts off every AI you connected. Free, always |
-
 ## What is inside
 
 | Part | What it does |
