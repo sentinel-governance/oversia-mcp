@@ -48,7 +48,7 @@ A connected AI app can ask, but never approve. Only a person can say yes, in Ove
 
 **One firm, everyone's AI:** invite your people, and each connects their own AI. You choose how many must say yes, from one person to everyone, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
 
-**Ask your group, free:** no AI needed. Send one link, everyone taps Yes or No, and the ring closes when enough people say Yes. Quick for friends (one tap, no sign-up, names not checked), or checked by email for family, clubs and work. See [oversia.ai/rings/start](https://oversia.ai/rings/start).
+**Ask your group, free:** no AI needed. Send one link, everyone taps Yes or No, and the ring closes when enough people say Yes. Quick for friends (one tap, no sign-up, names not checked), or checked by email for family, clubs and work. See [oversia.ai/rings/start](https://oversia.ai/rings/start). Need more than a quick answer? **Make it binding** comes with the paid plans, for 19 countries.
 
 **Security:** a security log of sign-ins and new passkeys, phones and keys, an email when one is added, and "sign out all other devices". In Personal, once you set up a passkey or phone key, every Yes needs it.
 
