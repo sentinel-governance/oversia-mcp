@@ -15,6 +15,8 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 
 <p align="center"><img src="assets/ask-first-demo.gif" width="760" alt="Example, 20 seconds: you ask Claude to book a Lisbon hotel and to ask you first. It costs 240 euros, over a 50 euro limit, so Oversia asks you on your phone. You tap Yes, go ahead. Claude goes ahead and you keep the receipt."></p>
 
+<p align="center">▶ <b><a href="https://www.youtube.com/watch?v=-vIpcDzFBEw">Watch how it works</a></b> (56 seconds)</p>
+
 <p align="center">⭐ <b>Find it useful? <a href="https://github.com/sentinel-governance/oversia-mcp">Star this repo</a></b> so other people can find it.</p>
 
 ---
