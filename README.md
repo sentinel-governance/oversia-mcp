@@ -50,7 +50,7 @@ A connected AI app can ask, but never approve. Only a person can say yes, in Ove
 
 **One firm, everyone's AI:** invite your people, and each connects their own AI. You choose how many must say yes, from one person to everyone, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
 
-**Ask your group, free:** no AI needed. Send one link, everyone taps Yes or No, and the ring closes when enough people say Yes. Quick for friends (one tap, no sign-up, names not checked), or checked by email for family, clubs and work. See [oversia.ai/rings/start](https://oversia.ai/rings/start). Need more than a quick answer? **Make it binding** comes with the paid plans, for 19 countries.
+**Ask your group, free:** no AI needed. Send one link, everyone taps Yes or No, and the ring closes when enough people say Yes. Quick for friends (one tap, no sign-up, names not checked), or checked by email for family, clubs and work. See [oversia.ai/rings/start](https://oversia.ai/rings/start). Need more than a quick answer? **Make it binding** works in 19 countries.
 
 **Security:** a security log of sign-ins and new passkeys, phones and keys, an email when one is added, and "sign out all other devices". In Personal, once you set up a passkey or phone key, every Yes needs it.
 
@@ -115,9 +115,8 @@ The tools you see depend on your account. The free AI Act tools also work withou
 
 | Plan | Price |
 |---|---|
-| Free | First 3 asks, Stop all free, always |
-| Personal | €2.99 a month or €24.99 a year (30 days' money back on the yearly plan). Family included (up to 5 family members, from kids to grandparents) |
-| Small business | €19 a month or €190 a year, for up to 5 people and any number of AI tools (founding price for sign-ups before 2 Dec 2027, then €29). Each step of €5 a month (€50 a year) adds 1 person and 10,000 decisions a month. 14 days free, no card. 250 staff or more: from €1,250 a month |
+| Personal | **Free forever for the first 10,000 people.** No card. Family included (up to 5 family members, from kids to grandparents). After 10,000: 3 free asks, then a paid plan. Stop all is free, always |
+| Small business | **Free for a year for the first 100 firms.** No card. Then €19 a month or €190 a year if you choose it, or it stops. Up to 5 people and any number of AI tools. Each step of €5 a month (€50 a year) adds 1 person and 10,000 decisions a month. 250 staff or more: from €1,250 a month |
 
 ## Your data
 
