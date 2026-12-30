@@ -115,7 +115,7 @@ The tools you see depend on your account. The free AI Act tools also work withou
 
 | Plan | Price |
 |---|---|
-| Personal | **Free forever for the first 10,000 people.** No card. Family included (up to 5 family members, from kids to grandparents). After 10,000: 3 free asks, then a paid plan. Stop all is free, always |
+| Personal | **Free forever for the first 10,000 users.** No card. Family included (up to 5 family members, from kids to grandparents). After 10,000: 3 free asks, then a paid plan. Stop all is free, always |
 | Small business | **Free for a year for the first 100 firms.** No card. Then €19 a month or €190 a year if you choose it, or it stops. Up to 5 people and any number of AI tools. Each step of €5 a month (€50 a year) adds 1 person and 10,000 decisions a month. 250 staff or more: from €1,250 a month |
 
 ## Your data
