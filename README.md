@@ -7,6 +7,7 @@ Human-in-the-loop approval for Claude, ChatGPT, Cursor, VS Code and any MCP clie
 <p align="center">
 <a href="https://oversia.ai">oversia.ai</a> ·
 <a href="https://claude.ai/directory/connectors/oversia">Claude directory</a> ·
+<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b26ea59c12c8191bfdf681d1ef00618">ChatGPT plugin</a> ·
 <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.oversia">MCP Registry</a> ·
 <a href="https://oversia.ai/help/connect">Setup guide</a>
 </p>
@@ -126,6 +127,7 @@ Oversia stores a short summary of each action your AI asks about (what, who, how
 ## Listed on
 
 [Claude directory](https://claude.ai/directory/connectors/oversia) ·
+[ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b26ea59c12c8191bfdf681d1ef00618) ·
 [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai.oversia) ·
 [Glama](https://glama.ai/mcp/connectors/ai.oversia/oversia) ·
 [mcp.so](https://mcp.so/servers/oversia-ai-agent-approval-asks-you-before-your-ai-buys) ·
