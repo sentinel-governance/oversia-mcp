@@ -31,6 +31,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 | **Transport** | Streamable HTTP |
 | **Registry names** | `ai.oversia/oversia`, `ai.oversia/ai-act-check` |
 | **Languages** | English, German, French, Italian, Spanish, Dutch, Portuguese (Brazil), Indonesian, Hindi, Japanese, Korean, Polish, Swedish, Turkish, Vietnamese, Thai, Arabic |
+| **Android app** | [Also on Google Play](https://play.google.com/store/apps/details?id=ai.oversia.app) |
 
 ## What it does
 
