@@ -48,7 +48,7 @@ Oversia is a remote **MCP server** that adds a human approval step to AI agents.
 
 **For small businesses: Human in the loop. On the record.** Human-in-the-loop approvals for AI tools, with a sealed, dated record of every approval and stop to help show the human oversight the **EU AI Act** requires for high-risk AI, plus a free EU AI Act checker.
 
-A connected AI app can ask, but never approve. Only a person can say yes, in Oversia or from their own email.
+A connected AI app can ask, but never approve. Only a person can say yes, signed in to Oversia. The link in an email can stop an ask, never approve it.
 
 **One firm, everyone's AI:** invite your people, and each connects their own AI. You choose how many must say yes, from one person to everyone, and it can change with the amount. One no stops it. See [oversia.ai/business](https://oversia.ai/business)
 
